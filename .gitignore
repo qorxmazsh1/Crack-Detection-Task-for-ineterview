@@ -1,20 +1,17 @@
-# Dataset
 Conglomerate Concrete*/
 data/
 *.png
 *.jpg
 *.jpeg
 
-# Models
 *.pth
 *.pt
 *.h5
 *.keras
 
-# Python
 __pycache__/
 *.pyc
 .env
+venv/
 
-# Outputs
 outputs/
